@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Token rieng cua layout_native_small_meta_low_cta_top.xml: sua o day chi anh huong ad nay. -->
+<resources>
+    <!-- card -->
+    <dimen name="ad_small_meta_low_cta_top_card_padding_horizontal">@dimen/_18sdp</dimen>
+    <dimen name="ad_small_meta_low_cta_top_card_padding_vertical">@dimen/_12sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_card_bg_color">#FFFFFF</color>
+    <dimen name="ad_small_meta_low_cta_top_card_stroke_width">1dp</dimen>
+    <color name="ad_small_meta_low_cta_top_card_stroke_color">#E5E6EB</color>
+    <dimen name="ad_small_meta_low_cta_top_card_radius">@dimen/_7sdp</dimen>
+    <!-- content -->
+    <dimen name="ad_small_meta_low_cta_top_content_margin_top">@dimen/_10sdp</dimen>
+    <!-- icon -->
+    <dimen name="ad_small_meta_low_cta_top_icon_width">@dimen/_38sdp</dimen>
+    <dimen name="ad_small_meta_low_cta_top_icon_height">@dimen/_38sdp</dimen>
+    <!-- title -->
+    <dimen name="ad_small_meta_low_cta_top_title_margin_start">@dimen/_12sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_title_text_color">#1D2129</color>
+    <dimen name="ad_small_meta_low_cta_top_title_text_size">@dimen/_11sdp</dimen>
+    <!-- sponsored -->
+    <dimen name="ad_small_meta_low_cta_top_sponsored_margin_top">@dimen/_3sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_sponsored_text_color">#86909C</color>
+    <!-- cta -->
+    <dimen name="ad_small_meta_low_cta_top_cta_width">@dimen/_80sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_cta_text_color">#165DFF</color>
+    <dimen name="ad_small_meta_low_cta_top_cta_text_size">@dimen/_11ssp</dimen>
+    <dimen name="ad_small_meta_low_cta_top_cta_radius">@dimen/_100sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_cta_bg_color">#00000000</color>
+    <dimen name="ad_small_meta_low_cta_top_cta_stroke_width">1dp</dimen>
+    <color name="ad_small_meta_low_cta_top_cta_stroke_color">#165DFF</color>
+    <!-- desc -->
+    <dimen name="ad_small_meta_low_cta_top_desc_margin_end">@dimen/_12sdp</dimen>
+    <color name="ad_small_meta_low_cta_top_desc_text_color">#86909C</color>
+    <dimen name="ad_small_meta_low_cta_top_desc_text_size">@dimen/_10sdp</dimen>
+</resources>

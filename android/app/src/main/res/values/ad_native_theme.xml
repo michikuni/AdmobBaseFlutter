@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Theme dùng khi inflate layout native (AdmobNativeAdFactory): cùng theme với AdmobBase
+        (Theme.Material.Light) để Button/TextView mặc định render giống hệt bản Kotlin.
+    -->
+    <style name="Theme.AdmobBase.NativeAd" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

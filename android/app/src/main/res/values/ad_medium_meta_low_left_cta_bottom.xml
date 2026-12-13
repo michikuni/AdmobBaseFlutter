@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Token rieng cua layout_native_medium_meta_low_left_cta_bottom.xml: sua o day chi anh huong ad nay. -->
+<resources>
+    <!-- card -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_card_padding_bottom">@dimen/_12sdp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_card_bg_color">#FFFFFF</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_card_stroke_width">1dp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_card_stroke_color">#E5E6EB</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_card_radius">@dimen/_7sdp</dimen>
+    <!-- media -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_media_width">@dimen/_120sdp</dimen>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_media_height">@dimen/_120sdp</dimen>
+    <!-- content -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_content_margin_horizontal">@dimen/_10sdp</dimen>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_content_margin_top">@dimen/_10sdp</dimen>
+    <!-- title -->
+    <color name="ad_medium_meta_low_left_cta_bottom_title_text_color">#1D2129</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_title_text_size">@dimen/_11sdp</dimen>
+    <!-- sponsored -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_sponsored_margin_top">@dimen/_3sdp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_sponsored_text_color">#86909C</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_sponsored_text_size">@dimen/_9ssp</dimen>
+    <!-- desc -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_desc_margin_bottom">@dimen/_10sdp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_desc_text_color">#86909C</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_desc_text_size">@dimen/_9sdp</dimen>
+    <!-- cta -->
+    <dimen name="ad_medium_meta_low_left_cta_bottom_cta_margin_horizontal">@dimen/_12sdp</dimen>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_cta_margin_top">@dimen/_12sdp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_cta_text_color">#165DFF</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_cta_text_size">@dimen/_13ssp</dimen>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_cta_radius">@dimen/_100sdp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_cta_bg_color">#00000000</color>
+    <dimen name="ad_medium_meta_low_left_cta_bottom_cta_stroke_width">1dp</dimen>
+    <color name="ad_medium_meta_low_left_cta_bottom_cta_stroke_color">#165DFF</color>
+</resources>

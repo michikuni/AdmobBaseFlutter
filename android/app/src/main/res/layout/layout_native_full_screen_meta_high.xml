@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:aapt="http://schemas.android.com/aapt"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ctlRoot"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/ad_full_screen_meta_high_card_bg_color">
+
+        <com.google.android.gms.ads.nativead.MediaView
+            android:id="@+id/ad_media"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvSponsored"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/ad_full_screen_meta_high_sponsored_margin_start"
+            android:layout_marginTop="@dimen/ad_full_screen_meta_high_sponsored_margin_top"
+            android:gravity="center"
+            android:text="Sponsored"
+            android:textColor="@color/ad_full_screen_meta_high_sponsored_text_color"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="HardcodedText" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/ad_full_screen_meta_high_group1_margin_horizontal"
+            android:layout_marginBottom="@dimen/ad_full_screen_meta_high_group1_margin_bottom"
+            app:layout_constraintBottom_toTopOf="@id/ad_call_to_action"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <ImageView
+                android:id="@+id/ad_app_icon"
+                android:layout_width="@dimen/ad_full_screen_meta_high_icon_width"
+                android:layout_height="@dimen/ad_full_screen_meta_high_icon_height"
+                android:adjustViewBounds="true"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:src="@tools:sample/avatars" />
+
+            <TextView
+                android:id="@+id/ad_headline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ad_full_screen_meta_high_title_margin_start"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textColor="@color/ad_full_screen_meta_high_title_text_color"
+                android:textSize="@dimen/ad_full_screen_meta_high_title_text_size"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/ad_app_icon"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="@tools:sample/lorem/random" />
+
+            <TextView
+                android:id="@+id/ad_body"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ad_full_screen_meta_high_desc_margin_top"
+                android:ellipsize="end"
+                android:lines="2"
+                android:maxLength="90"
+                android:maxLines="2"
+                android:textColor="@color/ad_full_screen_meta_high_desc_text_color"
+                android:textSize="@dimen/ad_full_screen_meta_high_desc_text_size"
+                app:layout_constraintEnd_toEndOf="@id/ad_headline"
+                app:layout_constraintStart_toStartOf="@id/ad_headline"
+                app:layout_constraintTop_toBottomOf="@+id/ad_headline"
+                tools:text="@tools:sample/lorem/random" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <Button
+            android:stateListAnimator="@null"
+            android:id="@+id/ad_call_to_action"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/ad_full_screen_meta_high_cta_height"
+            android:layout_marginHorizontal="@dimen/ad_full_screen_meta_high_cta_margin_horizontal"
+            android:layout_marginBottom="@dimen/ad_full_screen_meta_high_cta_margin_bottom"
+            android:gravity="center"
+            android:textColor="@color/ad_full_screen_meta_high_cta_text_color"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            tools:text="INSTALL">
+            <aapt:attr name="android:background">
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/ad_full_screen_meta_high_cta_radius" />
+                    <gradient android:angle="270" android:startColor="@color/ad_full_screen_meta_high_cta_gradient_start_color" android:centerColor="@color/ad_full_screen_meta_high_cta_gradient_center_color" android:endColor="@color/ad_full_screen_meta_high_cta_gradient_end_color" />
+                </shape>
+            </aapt:attr>
+        </Button>
+
+        <TextView
+            android:id="@+id/tvSkip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/ad_full_screen_meta_high_skip_margin_top"
+            android:layout_marginEnd="@dimen/ad_full_screen_meta_high_skip_margin_end"
+            android:paddingHorizontal="@dimen/ad_full_screen_meta_high_skip_padding_horizontal"
+            android:paddingVertical="@dimen/ad_full_screen_meta_high_skip_padding_vertical"
+            android:text="@string/skip"
+            android:textAllCaps="true"
+            android:textColor="@color/ad_full_screen_meta_high_skip_text_color"
+            android:textSize="@dimen/ad_full_screen_meta_high_skip_text_size"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+            <aapt:attr name="android:background">
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/ad_full_screen_meta_high_skip_radius" />
+                    <solid android:color="@color/ad_full_screen_meta_high_skip_bg_color" />
+                    <stroke android:width="@dimen/ad_full_screen_meta_high_skip_stroke_width" android:color="@color/ad_full_screen_meta_high_skip_stroke_color" />
+                </shape>
+            </aapt:attr>
+        </TextView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.gms.ads.nativead.NativeAdView>

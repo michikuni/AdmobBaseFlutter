@@ -1,0 +1,5 @@
+#include "Generated.xcconfig"
+
+// AdMob App ID THẬT cho iOS (dạng ca-app-pub-xxx~yyy) - bắt buộc điền trước khi release.
+// Còn REPLACE_ME thì build Release/Profile bị chặn (Run Script "Check AdMob App ID" trong Runner).
+ADMOB_APP_ID = REPLACE_ME

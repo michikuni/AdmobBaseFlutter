@@ -1,0 +1,115 @@
+{
+  "@@locale": "en",
+  "splashLoading": "Loading ...",
+  "languageTitle": "Language",
+  "languageSubtitle": "Select your language",
+  "languageLoading": "Loading language data…",
+  "languageApplying": "Applying language…",
+  "languageApplied": "Changes applied!",
+  "onboarding1Title": "Welcome aboard",
+  "onboarding1Desc": "A quick look at what you can do with the app.",
+  "onboarding2Title": "Everything in one place",
+  "onboarding2Desc": "Find what you need fast and pick up right where you left off.",
+  "onboardingTitle": "What games do you play?",
+  "onboardingSubtitle": "Select at least one to continue",
+  "btnContinue": "Continue",
+  "btnNext": "Next",
+  "btnDone": "Done",
+  "startTitle": "You're all set!",
+  "startSubtitle": "Tap Play to get started.",
+  "btnPlay": "Play",
+  "homeAdTestTitle": "Ad Testing",
+  "homeAdTestSubtitle": "Tap a button to load and preview each ad format",
+  "homeSectionFullscreen": "Fullscreen ads",
+  "homeSectionInline": "Inline ads",
+  "homeSectionNativeLayouts": "Native layouts",
+  "adTypeInterstitial": "Interstitial",
+  "adTypeRewarded": "Rewarded",
+  "adTypeRewardedInterstitial": "Rewarded Interstitial",
+  "adTypeAppOpen": "App Open",
+  "adTypeBanner": "Banner",
+  "adTypeNativeMedium": "Native (Medium)",
+  "adTypeNativeHorizontal": "Native (Horizontal)",
+  "adTypeNativeVideo": "Native (Video)",
+  "btnCancel": "Cancel",
+  "cdBack": "Back",
+  "cdClose": "Close",
+  "settingsTitle": "Settings",
+  "cdSettings": "Settings",
+  "settingsTerms": "Terms of Service",
+  "settingsPrivacyPolicy": "Privacy Policy",
+  "settingsRate": "Rate App",
+  "settingsShare": "Share App",
+  "settingsLanguage": "Language",
+  "settingsFeedback": "Feedback",
+  "settingsPrivacyOptions": "Privacy Options",
+  "settingsVersion": "Version {arg1}",
+  "@settingsVersion": {
+    "placeholders": {
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "shareAppText": "Check out {arg1}: {arg2}",
+  "@shareAppText": {
+    "placeholders": {
+      "arg1": {
+        "type": "String"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "feedbackEmailSubject": "Feedback - {arg1}",
+  "@feedbackEmailSubject": {
+    "placeholders": {
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "exitTitle": "Exit app?",
+  "exitMessage": "Are you sure you want to exit?",
+  "btnExit": "Exit",
+  "homeSectionConsent": "Consent (UMP) testing",
+  "homeSectionFcm": "Push (FCM) testing",
+  "consentForceEea": "Force EEA geography (debug only)",
+  "consentReset": "Reset consent",
+  "consentResetDone": "Consent reset — gather again to see the form",
+  "consentGather": "Gather consent (show form if required)",
+  "consentGatherResult": "Consent done — canRequestAds={arg1}",
+  "@consentGatherResult": {
+    "placeholders": {
+      "arg1": {
+        "type": "String"
+      }
+    }
+  },
+  "consentPrivacyForm": "Privacy options form",
+  "fcmGetToken": "Get FCM token",
+  "fcmTokenCopied": "FCM token copied to clipboard (full token in logcat)",
+  "fcmTokenFailed": "Failed to get FCM token",
+  "fcmNotConfigured": "Firebase not configured — run `flutterfire configure` (or add google-services.json / GoogleService-Info.plist)",
+  "fcmRequestPermission": "Request notification permission",
+  "notifPermissionGranted": "Notification permission granted",
+  "notifPermissionDenied": "Notification permission denied",
+  "notifPermissionNotNeeded": "Permission not needed on this OS version",
+  "adAttribution": "Ad",
+  "testAdLoading": "Loading ad…",
+  "testAdLoadFailed": "Failed to load ad",
+  "testAdRewardEarned": "Reward earned: {arg1} {arg2}",
+  "@testAdRewardEarned": {
+    "placeholders": {
+      "arg1": {
+        "type": "int"
+      },
+      "arg2": {
+        "type": "String"
+      }
+    }
+  },
+  "skip": "Skip",
+  "next": "Next"
+}

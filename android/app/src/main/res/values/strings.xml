@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Chỉ chứa text dùng trong layout native (res/layout/layout_native_*). Text của app nằm ở lib/l10n/*.arb -->
+<resources>
+    <string name="ad_attribution">Ad</string>
+    <string name="skip">Skip</string>
+    <string name="next">Next</string>
+</resources>

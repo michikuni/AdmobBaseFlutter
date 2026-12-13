@@ -1,0 +1,102 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter gen-l10n
+
+## exception
+
+FileSystemException: FileSystemException: Failed to decode data using encoding 'utf-8', path = '/Volumes/Akaza/Appbase/FlutterAdmobBase/lib/l10n/._app_ar.arb'
+
+```
+#0      _File._tryDecode (dart:io/file_impl.dart:704:7)
+#1      _File.readAsStringSync (dart:io/file_impl.dart:715:7)
+#2      ForwardingFile.readAsStringSync (package:file/src/forwarding/forwarding_file.dart:99:16)
+#3      ErrorHandlingFile.readAsStringSync.<anonymous closure> (package:flutter_tools/src/base/error_handling_io.dart:257:22)
+#4      _runSync (package:flutter_tools/src/base/error_handling_io.dart:1116:16)
+#5      ErrorHandlingFile.readAsStringSync (package:flutter_tools/src/base/error_handling_io.dart:256:12)
+#6      new AppResourceBundle (package:flutter_tools/src/localizations/gen_l10n_types.dart:623:35)
+#7      new AppResourceBundleCollection (package:flutter_tools/src/localizations/gen_l10n_types.dart:737:22)
+#8      LocalizationsGenerator._allBundles (package:flutter_tools/src/localizations/gen_l10n.dart:607:28)
+#9      LocalizationsGenerator._allBundles (package:flutter_tools/src/localizations/gen_l10n.dart)
+#10     LocalizationsGenerator.loadResources.<anonymous closure> (package:flutter_tools/src/localizations/gen_l10n.dart:983:13)
+#11     MappedIterator.moveNext (dart:_internal/iterable.dart:420:20)
+#12     new _GrowableList._ofOther (dart:core-patch/growable_array.dart:207:26)
+#13     new _GrowableList.of (dart:core-patch/growable_array.dart:156:26)
+#14     new List.of (dart:core-patch/array_patch.dart:39:18)
+#15     Iterable.toList (dart:core/iterable.dart:517:7)
+#16     LocalizationsGenerator.loadResources (package:flutter_tools/src/localizations/gen_l10n.dart:991:10)
+#17     generateLocalizations (package:flutter_tools/src/localizations/gen_l10n.dart:78:13)
+#18     GenerateLocalizationsCommand.runCommand (package:flutter_tools/src/commands/generate_localizations.dart:263:11)
+#19     FlutterCommand.verifyThenRunCommand (package:flutter_tools/src/runner/flutter_command.dart:1978:12)
+<asynchronous suspension>
+#20     FlutterCommand.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command.dart:1630:27)
+<asynchronous suspension>
+#21     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#22     CommandRunner.runCommand (package:args/command_runner.dart:212:13)
+<asynchronous suspension>
+#23     FlutterCommandRunner.runCommand.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:496:9)
+<asynchronous suspension>
+#24     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#25     FlutterCommandRunner.runCommand (package:flutter_tools/src/runner/flutter_command_runner.dart:431:5)
+<asynchronous suspension>
+#26     FlutterCommandRunner.run.<anonymous closure> (package:flutter_tools/src/runner/flutter_command_runner.dart:307:33)
+<asynchronous suspension>
+#27     run.<anonymous closure>.<anonymous closure> (package:flutter_tools/runner.dart:104:11)
+<asynchronous suspension>
+#28     AppContext.run.<anonymous closure> (package:flutter_tools/src/base/context.dart:154:19)
+<asynchronous suspension>
+#29     main (package:flutter_tools/executable.dart:103:3)
+<asynchronous suspension>
+```
+
+## flutter doctor
+
+```
+[✓] Flutter (Channel stable, 3.44.9, on macOS 27.0.1 26A434 darwin-arm64, locale en-VN) [2.0s]
+    • Flutter version 3.44.9 on channel stable at /opt/homebrew/share/flutter
+    • Upstream repository https://github.com/flutter/flutter.git
+    • Framework revision 6b182d2c75 (4 months ago), 2026-08-05 10:04:07 -0700
+    • Engine revision 5a2a6a42cc
+    • Dart version 3.12.2
+    • DevTools version 2.57.0
+    • Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop, enable-android, enable-ios, cli-animations, enable-native-assets, enable-swift-package-manager, omit-legacy-version-file, enable-lldb-debugging, enable-uiscene-migration
+
+[!] Android toolchain - develop for Android devices (Android SDK version 36.0.0) [3.9s]
+    • Android SDK at /Users/phuong/Library/Android/sdk
+    • Emulator version 37.1.11.0 (build_id 15917651) (CL:N/A)
+    • Platform android-37.0, build-tools 36.0.0
+    • ANDROID_HOME = /Users/phuong/Library/Android/sdk
+    • Java binary at: /Applications/Android Studio.app/Contents/jbr/Contents/Home/bin/java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    • Java version OpenJDK Runtime Environment (build 25.0.2+-15348964-b329.117)
+    ! Some Android licenses not accepted. To resolve this, run: flutter doctor --android-licenses
+
+[!] Xcode - develop for iOS and macOS (Xcode 27.2) [3.8s]
+    • Xcode at /Applications/Xcode.app/Contents/Developer
+    • Build 27B52
+    ✗ Unable to get list of installed Simulator runtimes.
+    ! CocoaPods not installed.
+        CocoaPods is a package manager for iOS or macOS platform code.
+        Without CocoaPods, plugins will not work on iOS or macOS.
+        For more info, see https://flutter.dev/to/platform-plugins
+      For installation instructions, see https://guides.cocoapods.org/using/getting-started.html#installation
+
+[✓] Chrome - develop for the web [3ms]
+    • Chrome at /Applications/Google Chrome.app/Contents/MacOS/Google Chrome
+
+[✓] Connected device (2 available) [10.8s]
+    • macOS (desktop) • macos  • darwin-arm64   • macOS 27.0.1 26A434 darwin-arm64
+    • Chrome (web)    • chrome • web-javascript • Google Chrome 158.0.8127.108
+    ! Error: Browsing on the local area network for iPhone của Minh Phương. Ensure the device is unlocked and attached with a cable or associated with the same local area network as this Mac.
+      The device must be opted into Developer Mode to connect wirelessly. (code -27)
+
+[✓] Network resources [340ms]
+    • All expected network resources are available.
+
+! Doctor found issues in 2 categories.
+```

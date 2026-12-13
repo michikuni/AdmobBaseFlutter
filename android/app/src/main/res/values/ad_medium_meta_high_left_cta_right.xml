@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Token rieng cua layout_native_medium_meta_high_left_cta_right.xml: sua o day chi anh huong ad nay. -->
+<resources>
+    <!-- card -->
+    <color name="ad_medium_meta_high_left_cta_right_card_bg_color">#FFFFFF</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_card_stroke_width">1dp</dimen>
+    <color name="ad_medium_meta_high_left_cta_right_card_stroke_color">#E5E6EB</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_card_radius">@dimen/_7sdp</dimen>
+    <!-- media -->
+    <dimen name="ad_medium_meta_high_left_cta_right_media_width">@dimen/_120sdp</dimen>
+    <dimen name="ad_medium_meta_high_left_cta_right_media_height">@dimen/_120sdp</dimen>
+    <!-- content -->
+    <dimen name="ad_medium_meta_high_left_cta_right_content_margin_horizontal">@dimen/_10sdp</dimen>
+    <dimen name="ad_medium_meta_high_left_cta_right_content_margin_top">@dimen/_5sdp</dimen>
+    <!-- title -->
+    <color name="ad_medium_meta_high_left_cta_right_title_text_color">#1D2129</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_title_text_size">@dimen/_11sdp</dimen>
+    <!-- sponsored -->
+    <dimen name="ad_medium_meta_high_left_cta_right_sponsored_margin_top">@dimen/_3sdp</dimen>
+    <color name="ad_medium_meta_high_left_cta_right_sponsored_text_color">#86909C</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_sponsored_text_size">@dimen/_9ssp</dimen>
+    <!-- desc -->
+    <color name="ad_medium_meta_high_left_cta_right_desc_text_color">#86909C</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_desc_text_size">@dimen/_9sdp</dimen>
+    <!-- cta -->
+    <dimen name="ad_medium_meta_high_left_cta_right_cta_height">@dimen/_30sdp</dimen>
+    <dimen name="ad_medium_meta_high_left_cta_right_cta_margin_bottom">@dimen/_5sdp</dimen>
+    <color name="ad_medium_meta_high_left_cta_right_cta_text_color">#FFFFFF</color>
+    <dimen name="ad_medium_meta_high_left_cta_right_cta_text_size">@dimen/_13ssp</dimen>
+    <dimen name="ad_medium_meta_high_left_cta_right_cta_radius">@dimen/_100sdp</dimen>
+    <color name="ad_medium_meta_high_left_cta_right_cta_gradient_start_color">#1D39C4</color>
+    <color name="ad_medium_meta_high_left_cta_right_cta_gradient_center_color">#2F54EB</color>
+    <color name="ad_medium_meta_high_left_cta_right_cta_gradient_end_color">#597EF7</color>
+</resources>

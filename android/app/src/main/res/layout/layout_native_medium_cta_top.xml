@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.google.android.gms.ads.nativead.NativeAdView xmlns:aapt="http://schemas.android.com/aapt"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/ctlRoot"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="@dimen/ad_medium_cta_top_card_padding_bottom">
+        <aapt:attr name="android:background">
+            <shape android:shape="rectangle">
+                <solid android:color="@color/ad_medium_cta_top_card_bg_color" />
+                <stroke android:width="@dimen/ad_medium_cta_top_card_stroke_width" android:color="@color/ad_medium_cta_top_card_stroke_color" />
+                <corners android:radius="@dimen/ad_medium_cta_top_card_radius" />
+            </shape>
+        </aapt:attr>
+
+        <TextView
+            android:id="@+id/tvAd"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="@dimen/ad_medium_cta_top_label_padding_horizontal"
+            android:paddingVertical="@dimen/ad_medium_cta_top_label_padding_vertical"
+            android:text="Ad"
+            android:textColor="@color/ad_medium_cta_top_label_text_color"
+            android:textSize="@dimen/ad_medium_cta_top_label_text_size"
+            android:textStyle="bold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="HardcodedText">
+            <aapt:attr name="android:background">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/ad_medium_cta_top_label_bg_color" />
+                    <corners android:bottomRightRadius="@dimen/ad_medium_cta_top_label_radius" />
+                </shape>
+            </aapt:attr>
+        </TextView>
+
+        <Button
+            android:stateListAnimator="@null"
+            android:id="@+id/ad_call_to_action"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/ad_medium_cta_top_cta_margin_horizontal"
+            android:layout_marginTop="@dimen/ad_medium_cta_top_cta_margin_top"
+            android:textAllCaps="false"
+            android:textColor="@color/ad_medium_cta_top_cta_text_color"
+            android:textSize="@dimen/ad_medium_cta_top_cta_text_size"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvAd"
+            tools:text="Download">
+            <aapt:attr name="android:background">
+                <shape android:shape="rectangle">
+                    <corners android:radius="@dimen/ad_medium_cta_top_cta_radius" />
+                    <gradient android:angle="270" android:startColor="@color/ad_medium_cta_top_cta_gradient_start_color" android:centerColor="@color/ad_medium_cta_top_cta_gradient_center_color" android:endColor="@color/ad_medium_cta_top_cta_gradient_end_color" />
+                </shape>
+            </aapt:attr>
+        </Button>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/ctlContent"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="@dimen/ad_medium_cta_top_content_margin_horizontal"
+            android:layout_marginTop="@dimen/ad_medium_cta_top_content_margin_top"
+            app:layout_constraintTop_toBottomOf="@id/ad_call_to_action">
+
+            <ImageView
+                android:id="@+id/ad_app_icon"
+                android:layout_width="@dimen/ad_medium_cta_top_icon_width"
+                android:layout_height="@dimen/ad_medium_cta_top_icon_height"
+                android:scaleType="centerCrop"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:src="@tools:sample/avatars" />
+
+            <TextView
+                android:id="@+id/ad_headline"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="@dimen/ad_medium_cta_top_title_margin_start"
+                android:ellipsize="end"
+                android:includeFontPadding="false"
+                android:singleLine="true"
+                android:textColor="@color/ad_medium_cta_top_title_text_color"
+                android:textSize="@dimen/ad_medium_cta_top_title_text_size"
+                android:textStyle="bold"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/ad_app_icon"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:text="@tools:sample/lorem/random" />
+
+            <TextView
+                android:id="@+id/ad_body"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/ad_medium_cta_top_desc_margin_top"
+                android:lines="2"
+                android:maxLines="2"
+                android:textColor="@color/ad_medium_cta_top_desc_text_color"
+                android:textSize="@dimen/ad_medium_cta_top_desc_text_size"
+                app:layout_constraintEnd_toEndOf="@id/ad_headline"
+                app:layout_constraintStart_toStartOf="@id/ad_headline"
+                app:layout_constraintTop_toBottomOf="@+id/ad_headline"
+                tools:text="@tools:sample/lorem/random" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <com.google.android.gms.ads.nativead.MediaView
+            android:id="@+id/ad_media"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/ad_medium_cta_top_media_height"
+            android:layout_marginHorizontal="@dimen/ad_medium_cta_top_media_margin_horizontal"
+            android:layout_marginTop="@dimen/ad_medium_cta_top_media_margin_top"
+            app:layout_constraintTop_toBottomOf="@id/ctlContent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.gms.ads.nativead.NativeAdView>
