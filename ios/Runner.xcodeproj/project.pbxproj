@@ -171,12 +171,12 @@
 			buildConfigurationList = 97C147051CF9000F007C117D /* Build configuration list for PBXNativeTarget "Runner" */;
 			buildPhases = (
 				9740EEB61CF901F6004384FC /* Run Script */,
+				A0B0C0D0E0F0000000000300 /* Check AdMob App ID */,
 				97C146EA1CF9000F007C117D /* Sources */,
 				97C146EB1CF9000F007C117D /* Frameworks */,
 				97C146EC1CF9000F007C117D /* Resources */,
 				9705A1C41CF9048500538489 /* Embed Frameworks */,
 				3B06AD1E1E4923F5004D2608 /* Thin Binary */,
-				A0B0C0D0E0F0000000000300 /* Configure AdMob App ID */,
 			);
 			buildRules = (
 			);
@@ -254,21 +254,20 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		A0B0C0D0E0F0000000000300 /* Configure AdMob App ID */ = {
+		A0B0C0D0E0F0000000000300 /* Check AdMob App ID */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputPaths = (
-				"${TARGET_BUILD_DIR}/${INFOPLIST_PATH}",
 			);
-			name = "Configure AdMob App ID";
+			name = "Check AdMob App ID";
 			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "/bin/sh \"${SRCROOT}/Scripts/configure_admob_app_id.sh\"";
+			shellScript = "if [ \"${CONFIGURATION}\" != \"Debug\" ] && [ \"${ADMOB_APP_ID}\" = \"REPLACE_ME\" ]; then\n  echo \"error: Thieu AdMob App ID that cho iOS (ADMOB_APP_ID = REPLACE_ME). Dien vao ios/Flutter/Release.xcconfig.\"\n  exit 1\nfi\n";
 		};
 		3B06AD1E1E4923F5004D2608 /* Thin Binary */ = {
 			isa = PBXShellScriptBuildPhase;
