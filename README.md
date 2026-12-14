@@ -186,7 +186,7 @@ Native Full fail → sang Onboarding; Remote Config không fetch được trong 
 
 ## Chạy & build (tách môi trường `dev` / `prod`)
 Môi trường được chọn qua `--dart-define=APP_ENV=dev|prod` (`lib/core/config/app_env.dart`):
-- **`dev`**: luôn dùng Google Test Ad IDs (kể cả khi build `--release` cho QA; trên Android `build.gradle.kts` tự dùng `testAdmobAppId` và bỏ qua check `REPLACE_ME`).
+- **`dev`**: luôn dùng Google Test Ad IDs (kể cả khi build `--release` cho QA; Android `build.gradle.kts` và iOS `ios/Scripts/configure_admob_app_id.sh` tự gán Test AdMob App ID và bỏ qua check `REPLACE_ME`).
 - **`prod`**: dùng Ad Unit ID & AdMob App ID thật khi build `--release`. Build `debug`/`profile` vẫn tự động ép ID test để tránh invalid traffic theo chính sách AdMob.
 - Nếu không truyền `APP_ENV`: `debug`/`profile` mặc định là `dev`, `release` mặc định là `prod`.
 
@@ -194,9 +194,11 @@ Môi trường được chọn qua `--dart-define=APP_ENV=dev|prod` (`lib/core/c
 flutter pub get
 flutter gen-l10n                                                   # sinh code l10n vào lib/l10n/gen/ (l10n.yaml)
 
-# Môi trường DEV (luôn dùng ID test)
+# Môi trường DEV (luôn dùng ID test — chạy được ngay cả khi chưa điền AdMob App ID thật)
 flutter run --dart-define=APP_ENV=dev
-flutter build apk --release --dart-define=APP_ENV=dev              # bản QA release Android (dùng test AdMob App ID)
+flutter build apk --release --dart-define=APP_ENV=dev              # bản QA release Android
+flutter build ios --release --no-codesign --dart-define=APP_ENV=dev # bản QA release iOS (không ký)
+flutter build ipa --release --dart-define=APP_ENV=dev              # bản QA IPA iOS (cần signing)
 
 # Môi trường PROD (ID thật — yêu cầu điền AdMob App ID thật cho Android & iOS)
 flutter build appbundle --release --dart-define=APP_ENV=prod       # release Android

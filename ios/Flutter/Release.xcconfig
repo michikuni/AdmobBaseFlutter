@@ -1,5 +1,6 @@
 #include "Generated.xcconfig"
 
-// AdMob App ID THẬT cho iOS (dạng ca-app-pub-xxx~yyy) - bắt buộc điền trước khi release.
-// Còn REPLACE_ME thì build Release/Profile bị chặn (Run Script "Check AdMob App ID" trong Runner).
+// AdMob App ID THẬT cho iOS (dạng ca-app-pub-xxx~yyy) - bắt buộc điền trước khi release prod.
+// Build Release prod còn REPLACE_ME sẽ bị chặn bởi script `ios/Scripts/configure_admob_app_id.sh`.
+// Build Debug / Profile hoặc truyền `--dart-define=APP_ENV=dev` tự dùng App ID test của Google.
 ADMOB_APP_ID = REPLACE_ME
