@@ -184,6 +184,7 @@ Native Full fail → sang Onboarding; Remote Config không fetch được trong 
 ## Chạy & build
 ```
 flutter pub get
+flutter gen-l10n                   # sinh code l10n vào lib/l10n/gen/ (tự chạy khi build nhờ generate: true, cấu hình tại l10n.yaml)
 flutter run                        # debug: ID test
 flutter build appbundle            # release Android (cần App ID thật)
 flutter build ipa                  # release iOS (cần App ID thật + signing)
