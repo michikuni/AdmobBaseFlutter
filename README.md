@@ -86,7 +86,10 @@ android/app/src/main/
 
 ios/Runner/NativeAd/
 ├── AdmobNativeAdFactory.swift        # factory + NativeAdSizerChannel
-├── NativeAdLayouts.swift             # 24 layout (cấu trúc + số đo theo XML gốc, đơn vị sdp)
+├── NativeAdLayouts.swift             # router 24 layout + shared helpers
+├── NativeAdSmallLayouts.swift        # nhóm layout Small
+├── NativeAdMediumLayouts.swift       # nhóm layout Medium / Horizontal / Media-left
+├── NativeAdFullLayouts.swift         # nhóm layout Full Screen
 └── NativeAdViews.swift               # khối dựng chung (card, label, CTA gradient/outline, stack...)
 ```
 
@@ -181,13 +184,23 @@ Giống AdmobBase: consent lỗi → app vẫn chạy; native Splash fail / quá
 load / bị cap → `onDismiss` gọi ngay; màn chờ impression tối đa 4s (chỉ đếm khi app foreground);
 Native Full fail → sang Onboarding; Remote Config không fetch được trong 3s → dùng giá trị đã lưu / default.
 
-## Chạy & build
-```
+## Chạy & build (tách môi trường `dev` / `prod`)
+Môi trường được chọn qua `--dart-define=APP_ENV=dev|prod` (`lib/core/config/app_env.dart`):
+- **`dev`**: luôn dùng Google Test Ad IDs (kể cả khi build `--release` cho QA; trên Android `build.gradle.kts` tự dùng `testAdmobAppId` và bỏ qua check `REPLACE_ME`).
+- **`prod`**: dùng Ad Unit ID & AdMob App ID thật khi build `--release`. Build `debug`/`profile` vẫn tự động ép ID test để tránh invalid traffic theo chính sách AdMob.
+- Nếu không truyền `APP_ENV`: `debug`/`profile` mặc định là `dev`, `release` mặc định là `prod`.
+
+```bash
 flutter pub get
-flutter gen-l10n                   # sinh code l10n vào lib/l10n/gen/ (tự chạy khi build nhờ generate: true, cấu hình tại l10n.yaml)
-flutter run                        # debug: ID test
-flutter build appbundle            # release Android (cần App ID thật)
-flutter build ipa                  # release iOS (cần App ID thật + signing)
+flutter gen-l10n                                                   # sinh code l10n vào lib/l10n/gen/ (l10n.yaml)
+
+# Môi trường DEV (luôn dùng ID test)
+flutter run --dart-define=APP_ENV=dev
+flutter build apk --release --dart-define=APP_ENV=dev              # bản QA release Android (dùng test AdMob App ID)
+
+# Môi trường PROD (ID thật — yêu cầu điền AdMob App ID thật cho Android & iOS)
+flutter build appbundle --release --dart-define=APP_ENV=prod       # release Android
+flutter build ipa --release --dart-define=APP_ENV=prod             # release iOS (+ signing)
 ```
 ⚠️ **Không đặt project trên ổ ExFAT/FAT** (như `/Volumes/Akaza`): macOS sinh file `._*` cạnh mọi
 file, làm `flutter gen-l10n` crash và Gradle fail (`._drawable-v21 is not a directory`). Chuyển
