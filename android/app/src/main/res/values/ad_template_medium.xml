@@ -5,9 +5,9 @@
     <dimen name="ad_template_medium_height">@dimen/_250sdp</dimen>
     <!-- card -->
     <dimen name="ad_template_medium_card_padding">@dimen/_10sdp</dimen>
-    <color name="ad_template_medium_card_bg_color">#FFFFFF</color>
+    <color name="ad_template_medium_card_bg_color">@color/ad_native_card_bg</color>
     <dimen name="ad_template_medium_card_stroke_width">1dp</dimen>
-    <color name="ad_template_medium_card_stroke_color">#E5E7EB</color>
+    <color name="ad_template_medium_card_stroke_color">@color/ad_native_template_card_stroke</color>
     <dimen name="ad_template_medium_card_radius">@dimen/_10sdp</dimen>
     <!-- icon -->
     <dimen name="ad_template_medium_icon_width">@dimen/_37sdp</dimen>
@@ -19,17 +19,17 @@
     <dimen name="ad_template_medium_label_padding_top">@dimen/_1sdp</dimen>
     <dimen name="ad_template_medium_label_padding_end">@dimen/_4sdp</dimen>
     <dimen name="ad_template_medium_label_padding_bottom">@dimen/_1sdp</dimen>
-    <color name="ad_template_medium_label_text_color">#FFFFFF</color>
+    <color name="ad_template_medium_label_text_color">@color/ad_native_badge_text</color>
     <dimen name="ad_template_medium_label_text_size">@dimen/_8ssp</dimen>
-    <color name="ad_template_medium_label_bg_color">#F4B400</color>
+    <color name="ad_template_medium_label_bg_color">@color/ad_native_template_badge_bg</color>
     <dimen name="ad_template_medium_label_radius">@dimen/_3sdp</dimen>
     <!-- title -->
     <dimen name="ad_template_medium_title_margin_start">@dimen/_5sdp</dimen>
-    <color name="ad_template_medium_title_text_color">#1F2937</color>
+    <color name="ad_template_medium_title_text_color">@color/ad_native_template_title_text</color>
     <dimen name="ad_template_medium_title_text_size">@dimen/_12ssp</dimen>
     <!-- desc -->
     <dimen name="ad_template_medium_desc_margin_top">@dimen/_2sdp</dimen>
-    <color name="ad_template_medium_desc_text_color">#6B7280</color>
+    <color name="ad_template_medium_desc_text_color">@color/ad_native_template_desc_text</color>
     <dimen name="ad_template_medium_desc_text_size">@dimen/_10ssp</dimen>
     <!-- media -->
     <dimen name="ad_template_medium_media_height">@dimen/_133sdp</dimen>
@@ -37,8 +37,8 @@
     <!-- cta -->
     <dimen name="ad_template_medium_cta_height">@dimen/_38sdp</dimen>
     <dimen name="ad_template_medium_cta_margin_top">@dimen/_8sdp</dimen>
-    <color name="ad_template_medium_cta_text_color">#FFFFFF</color>
+    <color name="ad_template_medium_cta_text_color">@color/ad_native_cta_text</color>
     <dimen name="ad_template_medium_cta_text_size">@dimen/_12ssp</dimen>
-    <color name="ad_template_medium_cta_bg_color">#4F46E5</color>
+    <color name="ad_template_medium_cta_bg_color">@color/ad_native_template_cta_bg</color>
     <dimen name="ad_template_medium_cta_radius">@dimen/_8sdp</dimen>
 </resources>

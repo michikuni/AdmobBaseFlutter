@@ -2,9 +2,9 @@
 <!-- Token rieng cua layout_native_medium_left_cta_right.xml: sua o day chi anh huong ad nay. -->
 <resources>
     <!-- card -->
-    <color name="ad_medium_left_cta_right_card_bg_color">#FFFFFF</color>
+    <color name="ad_medium_left_cta_right_card_bg_color">@color/ad_native_card_bg</color>
     <dimen name="ad_medium_left_cta_right_card_stroke_width">1dp</dimen>
-    <color name="ad_medium_left_cta_right_card_stroke_color">#E5E6EB</color>
+    <color name="ad_medium_left_cta_right_card_stroke_color">@color/ad_native_card_stroke</color>
     <dimen name="ad_medium_left_cta_right_card_radius">@dimen/_7sdp</dimen>
     <!-- media -->
     <dimen name="ad_medium_left_cta_right_media_width">@dimen/_120sdp</dimen>
@@ -12,25 +12,25 @@
     <!-- title -->
     <dimen name="ad_medium_left_cta_right_title_margin_horizontal">@dimen/_10sdp</dimen>
     <dimen name="ad_medium_left_cta_right_title_margin_top">@dimen/_5sdp</dimen>
-    <color name="ad_medium_left_cta_right_title_text_color">#1D2129</color>
+    <color name="ad_medium_left_cta_right_title_text_color">@color/ad_native_title_text</color>
     <dimen name="ad_medium_left_cta_right_title_text_size">@dimen/_11sdp</dimen>
     <!-- label -->
     <dimen name="ad_medium_left_cta_right_label_padding_horizontal">@dimen/_4sdp</dimen>
     <dimen name="ad_medium_left_cta_right_label_padding_vertical">@dimen/_2sdp</dimen>
-    <color name="ad_medium_left_cta_right_label_text_color">#FFFFFF</color>
+    <color name="ad_medium_left_cta_right_label_text_color">@color/ad_native_badge_text</color>
     <dimen name="ad_medium_left_cta_right_label_text_size">@dimen/_8ssp</dimen>
-    <color name="ad_medium_left_cta_right_label_bg_color">#A9AEB8</color>
+    <color name="ad_medium_left_cta_right_label_bg_color">@color/ad_native_badge_bg</color>
     <dimen name="ad_medium_left_cta_right_label_radius">@dimen/_2sdp</dimen>
     <!-- desc -->
-    <color name="ad_medium_left_cta_right_desc_text_color">#86909C</color>
+    <color name="ad_medium_left_cta_right_desc_text_color">@color/ad_native_desc_text</color>
     <dimen name="ad_medium_left_cta_right_desc_text_size">@dimen/_9sdp</dimen>
     <!-- cta -->
     <dimen name="ad_medium_left_cta_right_cta_height">@dimen/_30sdp</dimen>
     <dimen name="ad_medium_left_cta_right_cta_margin_bottom">@dimen/_5sdp</dimen>
-    <color name="ad_medium_left_cta_right_cta_text_color">#FFFFFF</color>
+    <color name="ad_medium_left_cta_right_cta_text_color">@color/ad_native_cta_text</color>
     <dimen name="ad_medium_left_cta_right_cta_text_size">@dimen/_13ssp</dimen>
     <dimen name="ad_medium_left_cta_right_cta_radius">@dimen/_100sdp</dimen>
-    <color name="ad_medium_left_cta_right_cta_gradient_start_color">#1D39C4</color>
-    <color name="ad_medium_left_cta_right_cta_gradient_center_color">#2F54EB</color>
-    <color name="ad_medium_left_cta_right_cta_gradient_end_color">#597EF7</color>
+    <color name="ad_medium_left_cta_right_cta_gradient_start_color">@color/ad_native_cta_gradient_start</color>
+    <color name="ad_medium_left_cta_right_cta_gradient_center_color">@color/ad_native_cta_gradient_center</color>
+    <color name="ad_medium_left_cta_right_cta_gradient_end_color">@color/ad_native_cta_gradient_end</color>
 </resources>

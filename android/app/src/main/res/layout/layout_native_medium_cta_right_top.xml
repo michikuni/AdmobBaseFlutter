@@ -20,6 +20,7 @@
         </aapt:attr>
 
         <TextView
+            style="@style/Widget.AdmobBase.NativeAd.AdBadge"
             android:id="@+id/tvAd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -28,7 +29,6 @@
             android:text="Ad"
             android:textColor="@color/ad_medium_cta_right_top_label_text_color"
             android:textSize="@dimen/ad_medium_cta_right_top_label_text_size"
-            android:textStyle="bold"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             tools:ignore="HardcodedText">
@@ -41,17 +41,16 @@
         </TextView>
 
         <TextView
+            style="@style/Widget.AdmobBase.NativeAd.Headline"
             android:id="@+id/ad_headline"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="@dimen/ad_medium_cta_right_top_title_margin_horizontal"
             android:layout_marginTop="@dimen/ad_medium_cta_right_top_title_margin_top"
-            android:ellipsize="end"
             android:includeFontPadding="false"
             android:singleLine="true"
             android:textColor="@color/ad_medium_cta_right_top_title_text_color"
             android:textSize="@dimen/ad_medium_cta_right_top_title_text_size"
-            android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/ad_media"
@@ -100,14 +99,12 @@
                 tools:text="@tools:sample/lorem/random" />
 
             <Button
-                android:stateListAnimator="@null"
+                style="@style/Widget.AdmobBase.NativeAd.CtaButton"
                 android:id="@+id/ad_call_to_action"
                 android:layout_width="@dimen/ad_medium_cta_right_top_cta_width"
                 android:layout_height="wrap_content"
-                android:textAllCaps="false"
                 android:textColor="@color/ad_medium_cta_right_top_cta_text_color"
                 android:textSize="@dimen/ad_medium_cta_right_top_cta_text_size"
-                android:textStyle="bold"
                 app:layout_constraintBottom_toBottomOf="parent"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintTop_toTopOf="parent"

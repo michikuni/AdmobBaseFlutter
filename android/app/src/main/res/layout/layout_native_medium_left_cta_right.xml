@@ -26,17 +26,16 @@
             app:layout_constraintTop_toTopOf="parent" />
 
         <TextView
+            style="@style/Widget.AdmobBase.NativeAd.Headline"
             android:id="@+id/ad_headline"
             android:layout_width="0dp"
             android:layout_height="wrap_content"
             android:layout_marginHorizontal="@dimen/ad_medium_left_cta_right_title_margin_horizontal"
             android:layout_marginTop="@dimen/ad_medium_left_cta_right_title_margin_top"
-            android:ellipsize="end"
             android:includeFontPadding="false"
             android:singleLine="true"
             android:textColor="@color/ad_medium_left_cta_right_title_text_color"
             android:textSize="@dimen/ad_medium_left_cta_right_title_text_size"
-            android:textStyle="bold"
             app:layout_constraintBottom_toTopOf="@id/tvAd"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toEndOf="@id/ad_media"
@@ -44,6 +43,7 @@
             tools:text="@tools:sample/lorem/random" />
 
         <TextView
+            style="@style/Widget.AdmobBase.NativeAd.AdBadge"
             android:id="@+id/tvAd"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
@@ -53,7 +53,6 @@
             android:text="Ad"
             android:textColor="@color/ad_medium_left_cta_right_label_text_color"
             android:textSize="@dimen/ad_medium_left_cta_right_label_text_size"
-            android:textStyle="bold"
             app:layout_constraintBottom_toTopOf="@id/ad_body"
             app:layout_constraintStart_toStartOf="@id/ad_headline"
             app:layout_constraintTop_toBottomOf="@id/ad_headline"
@@ -81,15 +80,13 @@
             tools:text="@tools:sample/lorem/random" />
 
         <Button
-            android:stateListAnimator="@null"
+            style="@style/Widget.AdmobBase.NativeAd.CtaButton"
             android:id="@+id/ad_call_to_action"
             android:layout_width="0dp"
             android:layout_height="@dimen/ad_medium_left_cta_right_cta_height"
             android:layout_marginBottom="@dimen/ad_medium_left_cta_right_cta_margin_bottom"
-            android:textAllCaps="false"
             android:textColor="@color/ad_medium_left_cta_right_cta_text_color"
             android:textSize="@dimen/ad_medium_left_cta_right_cta_text_size"
-            android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="@id/ad_media"
             app:layout_constraintEnd_toEndOf="@id/ad_headline"
             app:layout_constraintStart_toStartOf="@id/ad_headline"

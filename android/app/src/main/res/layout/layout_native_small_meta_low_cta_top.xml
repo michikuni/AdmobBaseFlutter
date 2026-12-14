@@ -38,16 +38,15 @@
                 tools:src="@tools:sample/avatars" />
 
             <TextView
+                style="@style/Widget.AdmobBase.NativeAd.Headline"
                 android:id="@+id/ad_headline"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="@dimen/ad_small_meta_low_cta_top_title_margin_start"
-                android:ellipsize="end"
                 android:includeFontPadding="false"
                 android:singleLine="true"
                 android:textColor="@color/ad_small_meta_low_cta_top_title_text_color"
                 android:textSize="@dimen/ad_small_meta_low_cta_top_title_text_size"
-                android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toEndOf="@id/ad_app_icon"
                 app:layout_constraintTop_toTopOf="parent"
@@ -68,14 +67,12 @@
         </androidx.constraintlayout.widget.ConstraintLayout>
 
         <Button
-            android:stateListAnimator="@null"
+            style="@style/Widget.AdmobBase.NativeAd.CtaButton"
             android:id="@+id/ad_call_to_action"
             android:layout_width="@dimen/ad_small_meta_low_cta_top_cta_width"
             android:layout_height="wrap_content"
-            android:textAllCaps="false"
             android:textColor="@color/ad_small_meta_low_cta_top_cta_text_color"
             android:textSize="@dimen/ad_small_meta_low_cta_top_cta_text_size"
-            android:textStyle="bold"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintTop_toTopOf="parent"
             tools:text="Download">

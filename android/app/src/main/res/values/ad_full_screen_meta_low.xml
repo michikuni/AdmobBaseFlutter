@@ -2,11 +2,11 @@
 <!-- Token rieng cua layout_native_full_screen_meta_low.xml: sua o day chi anh huong ad nay. -->
 <resources>
     <!-- card -->
-    <color name="ad_full_screen_meta_low_card_bg_color">#FFFFFF</color>
+    <color name="ad_full_screen_meta_low_card_bg_color">@color/ad_native_card_bg</color>
     <!-- sponsored -->
     <dimen name="ad_full_screen_meta_low_sponsored_margin_start">@dimen/_18sdp</dimen>
     <dimen name="ad_full_screen_meta_low_sponsored_margin_top">@dimen/_28sdp</dimen>
-    <color name="ad_full_screen_meta_low_sponsored_text_color">#86909C</color>
+    <color name="ad_full_screen_meta_low_sponsored_text_color">@color/ad_native_desc_text</color>
     <!-- group1 -->
     <dimen name="ad_full_screen_meta_low_group1_margin_horizontal">@dimen/_18sdp</dimen>
     <dimen name="ad_full_screen_meta_low_group1_margin_top">@dimen/_16sdp</dimen>
@@ -15,11 +15,11 @@
     <dimen name="ad_full_screen_meta_low_icon_height">@dimen/_38sdp</dimen>
     <!-- title -->
     <dimen name="ad_full_screen_meta_low_title_margin_start">@dimen/_12sdp</dimen>
-    <color name="ad_full_screen_meta_low_title_text_color">#1D2129</color>
+    <color name="ad_full_screen_meta_low_title_text_color">@color/ad_native_title_text</color>
     <dimen name="ad_full_screen_meta_low_title_text_size">@dimen/_13sdp</dimen>
     <!-- desc -->
     <dimen name="ad_full_screen_meta_low_desc_margin_top">@dimen/_4sdp</dimen>
-    <color name="ad_full_screen_meta_low_desc_text_color">#86909C</color>
+    <color name="ad_full_screen_meta_low_desc_text_color">@color/ad_native_desc_text</color>
     <dimen name="ad_full_screen_meta_low_desc_text_size">@dimen/_10sdp</dimen>
     <!-- group2 -->
     <dimen name="ad_full_screen_meta_low_group2_margin_horizontal">@dimen/_18sdp</dimen>
@@ -28,11 +28,11 @@
     <!-- cta -->
     <dimen name="ad_full_screen_meta_low_cta_height">@dimen/_40sdp</dimen>
     <dimen name="ad_full_screen_meta_low_cta_margin_end">@dimen/_6sdp</dimen>
-    <color name="ad_full_screen_meta_low_cta_text_color">#165DFF</color>
+    <color name="ad_full_screen_meta_low_cta_text_color">@color/ad_native_cta_outline</color>
     <dimen name="ad_full_screen_meta_low_cta_radius">@dimen/_100sdp</dimen>
-    <color name="ad_full_screen_meta_low_cta_bg_color">#00000000</color>
+    <color name="ad_full_screen_meta_low_cta_bg_color">@color/ad_native_cta_transparent</color>
     <dimen name="ad_full_screen_meta_low_cta_stroke_width">1dp</dimen>
-    <color name="ad_full_screen_meta_low_cta_stroke_color">#165DFF</color>
+    <color name="ad_full_screen_meta_low_cta_stroke_color">@color/ad_native_cta_outline</color>
     <!-- next -->
     <dimen name="ad_full_screen_meta_low_next_height">@dimen/_40sdp</dimen>
     <dimen name="ad_full_screen_meta_low_next_margin_start">@dimen/_6sdp</dimen>
