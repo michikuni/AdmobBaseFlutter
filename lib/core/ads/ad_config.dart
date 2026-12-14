@@ -55,8 +55,11 @@ class AdConfig {
   /// Đổi thành `false` ở đây là tắt ads ngay cả khi không có Firebase.
   static const defaultAdsEnabled = true;
 
+  @visibleForTesting
+  static bool? debugUseTestIdsOverride;
+
   /// Build debug/profile khóa cứng ID test - không bao giờ load ad thật khi dev.
-  static bool get useTestIds => !kReleaseMode;
+  static bool get useTestIds => debugUseTestIdsOverride ?? !kReleaseMode;
 
   /// Gọi 1 lần trong main(), TRƯỚC [RemoteConfigService.init].
   static void init() => RemoteConfigService.addOnActivatedListener(_applyToAdManagers);

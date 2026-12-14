@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../core/ads/ad_config.dart';
@@ -30,7 +31,18 @@ class SplashState {
 /// 3. Native Splash: load xong giữ 1s rồi đi; fail đi luôn; tối đa 10s (đếm sau khi consent xong).
 /// 4. Đi tiếp: user cũ / `onboarding_flow_enable = false` -> Home, còn lại -> Choose Language.
 class SplashCubit extends Cubit<SplashState> {
-  SplashCubit() : super(const SplashState()) {
+  SplashCubit({
+    Future<void> Function()? waitForRemoteConfig,
+    Future<bool> Function()? gatherConsent,
+    VoidCallback? preloadAppOpen,
+    VoidCallback? preloadFirstFlow,
+    void Function(String? adUnitId)? preloadInterstitial,
+  })  : _waitForRemoteConfig = waitForRemoteConfig ?? _defaultWaitForRemoteConfig,
+        _gatherConsent = gatherConsent ?? ConsentManager.gatherConsent,
+        _preloadAppOpen = preloadAppOpen ?? AppOpenAdManager.preload,
+        _preloadFirstFlow = preloadFirstFlow ?? FirstFlowAds.preloadAll,
+        _preloadInterstitial = preloadInterstitial ?? InterstitialAdManager.preload,
+        super(const SplashState()) {
     _start();
   }
 
@@ -38,23 +50,32 @@ class SplashCubit extends Cubit<SplashState> {
   static const _navigateDelay = Duration(seconds: 1);
   static const _adLoadTimeout = Duration(seconds: 10);
 
+  static Future<void> _defaultWaitForRemoteConfig() =>
+      RemoteConfigService.firstFetch.timeout(_remoteConfigTimeout, onTimeout: () {});
+
+  final Future<void> Function() _waitForRemoteConfig;
+  final Future<bool> Function() _gatherConsent;
+  final VoidCallback _preloadAppOpen;
+  final VoidCallback _preloadFirstFlow;
+  final void Function(String? adUnitId) _preloadInterstitial;
+
   Timer? _timer;
 
   /// User chưa qua luồng mở app + luồng đang bật -> đi luồng Choose Language ... Start.
   static bool get _runFirstFlow => !OnboardingPrefs.isCompleted && AdConfig.isOnboardingFlowEnabled;
 
   Future<void> _start() async {
-    await RemoteConfigService.firstFetch.timeout(_remoteConfigTimeout, onTimeout: () {});
-    final allowed = await ConsentManager.gatherConsent();
+    await _waitForRemoteConfig();
+    final allowed = await _gatherConsent();
     if (isClosed) return;
 
     if (allowed) {
       // App Open cho lần foreground kế tiếp
-      AppOpenAdManager.preload();
+      _preloadAppOpen();
       if (_runFirstFlow) {
         // Load sẵn native cả luồng (gồm native Splash) + interstitial Onboarding để show được liền
-        FirstFlowAds.preloadAll();
-        InterstitialAdManager.preload(AdConfig.interstitialOnboarding);
+        _preloadFirstFlow();
+        _preloadInterstitial(AdConfig.interstitialOnboarding);
       }
     }
 

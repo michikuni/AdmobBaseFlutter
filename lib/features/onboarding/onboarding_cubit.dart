@@ -1,5 +1,6 @@
 import 'dart:async';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 
 import '../../core/ads/ad_config.dart';
@@ -39,10 +40,18 @@ class OnboardingState {
       );
 }
 
+typedef ShowInterstitialFn = void Function(
+  String? adUnitId, {
+  bool reloadAfter,
+  required VoidCallback onDismiss,
+});
+
 /// Onboarding 3 page. Page cuối dùng Done (không phải Next/Continue): AdMob khuyến nghị
 /// interstitial sau khi xong 1 chặng và TRƯỚC break page có nút đi tiếp (màn Start).
 class OnboardingCubit extends Cubit<OnboardingState> {
-  OnboardingCubit() : super(const OnboardingState());
+  OnboardingCubit({ShowInterstitialFn? showInterstitial})
+      : _showInterstitial = showInterstitial ?? InterstitialAdManager.show,
+        super(const OnboardingState());
 
   /// 2 page giới thiệu + 1 page chọn sở thích. Đổi số page thì sửa cả FirstFlowAds._onboardingNatives.
   static const pageCount = 3;
@@ -52,6 +61,7 @@ class OnboardingCubit extends Cubit<OnboardingState> {
   /// click nhầm vào ad (khuyến nghị AdMob).
   static const _interstitialDelay = Duration(milliseconds: 800);
 
+  final ShowInterstitialFn _showInterstitial;
   Timer? _timer;
 
   void onPageChanged(int page) => emit(state.copyWith(page: page));
@@ -72,7 +82,7 @@ class OnboardingCubit extends Cubit<OnboardingState> {
     _timer = Timer(_interstitialDelay, () {
       // Chỉ show khi app ở foreground; chưa load kịp / bị cap -> onDismiss gọi ngay, không kẹt
       runWhenResumed(() {
-        InterstitialAdManager.show(
+        _showInterstitial(
           AdConfig.interstitialOnboarding,
           reloadAfter: false,
           onDismiss: () {
