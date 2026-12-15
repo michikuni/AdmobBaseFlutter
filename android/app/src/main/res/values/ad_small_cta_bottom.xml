@@ -3,16 +3,16 @@
 <resources>
     <!-- card -->
     <dimen name="ad_small_cta_bottom_card_padding_bottom">@dimen/_12sdp</dimen>
-    <color name="ad_small_cta_bottom_card_bg_color">#FFFFFF</color>
+    <color name="ad_small_cta_bottom_card_bg_color">@color/ad_native_card_bg</color>
     <dimen name="ad_small_cta_bottom_card_stroke_width">1dp</dimen>
-    <color name="ad_small_cta_bottom_card_stroke_color">#E5E6EB</color>
+    <color name="ad_small_cta_bottom_card_stroke_color">@color/ad_native_card_stroke</color>
     <dimen name="ad_small_cta_bottom_card_radius">@dimen/_7sdp</dimen>
     <!-- label -->
-    <color name="ad_small_cta_bottom_label_text_color">#FFFFFF</color>
+    <color name="ad_small_cta_bottom_label_text_color">@color/ad_native_badge_text</color>
     <dimen name="ad_small_cta_bottom_label_padding_horizontal">@dimen/_4sdp</dimen>
     <dimen name="ad_small_cta_bottom_label_padding_vertical">@dimen/_2sdp</dimen>
     <dimen name="ad_small_cta_bottom_label_text_size">@dimen/_8ssp</dimen>
-    <color name="ad_small_cta_bottom_label_bg_color">#A9AEB8</color>
+    <color name="ad_small_cta_bottom_label_bg_color">@color/ad_native_badge_bg</color>
     <dimen name="ad_small_cta_bottom_label_radius">@dimen/_3sdp</dimen>
     <!-- content -->
     <dimen name="ad_small_cta_bottom_content_margin_horizontal">@dimen/_16sdp</dimen>
@@ -22,19 +22,19 @@
     <dimen name="ad_small_cta_bottom_icon_height">@dimen/_38sdp</dimen>
     <!-- title -->
     <dimen name="ad_small_cta_bottom_title_margin_start">@dimen/_12sdp</dimen>
-    <color name="ad_small_cta_bottom_title_text_color">#1D2129</color>
+    <color name="ad_small_cta_bottom_title_text_color">@color/ad_native_title_text</color>
     <dimen name="ad_small_cta_bottom_title_text_size">@dimen/_12sdp</dimen>
     <!-- desc -->
     <dimen name="ad_small_cta_bottom_desc_margin_top">@dimen/_3sdp</dimen>
-    <color name="ad_small_cta_bottom_desc_text_color">#86909C</color>
+    <color name="ad_small_cta_bottom_desc_text_color">@color/ad_native_desc_text</color>
     <dimen name="ad_small_cta_bottom_desc_text_size">@dimen/_9sdp</dimen>
     <!-- cta -->
     <dimen name="ad_small_cta_bottom_cta_margin_horizontal">@dimen/_16sdp</dimen>
     <dimen name="ad_small_cta_bottom_cta_margin_top">@dimen/_10sdp</dimen>
-    <color name="ad_small_cta_bottom_cta_text_color">#FFFFFF</color>
+    <color name="ad_small_cta_bottom_cta_text_color">@color/ad_native_cta_text</color>
     <dimen name="ad_small_cta_bottom_cta_text_size">@dimen/_13ssp</dimen>
     <dimen name="ad_small_cta_bottom_cta_radius">@dimen/_100sdp</dimen>
-    <color name="ad_small_cta_bottom_cta_gradient_start_color">#1D39C4</color>
-    <color name="ad_small_cta_bottom_cta_gradient_center_color">#2F54EB</color>
-    <color name="ad_small_cta_bottom_cta_gradient_end_color">#597EF7</color>
+    <color name="ad_small_cta_bottom_cta_gradient_start_color">@color/ad_native_cta_gradient_start</color>
+    <color name="ad_small_cta_bottom_cta_gradient_center_color">@color/ad_native_cta_gradient_center</color>
+    <color name="ad_small_cta_bottom_cta_gradient_end_color">@color/ad_native_cta_gradient_end</color>
 </resources>

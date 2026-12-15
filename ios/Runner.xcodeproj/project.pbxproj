@@ -15,6 +15,9 @@
 		A0B0C0D0E0F0000000000200 /* NativeAdViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000100 /* NativeAdViews.swift */; };
 		A0B0C0D0E0F0000000000201 /* NativeAdLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000101 /* NativeAdLayouts.swift */; };
 		A0B0C0D0E0F0000000000202 /* AdmobNativeAdFactory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000102 /* AdmobNativeAdFactory.swift */; };
+		A0B0C0D0E0F0000000000203 /* NativeAdSmallLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000103 /* NativeAdSmallLayouts.swift */; };
+		A0B0C0D0E0F0000000000204 /* NativeAdMediumLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000104 /* NativeAdMediumLayouts.swift */; };
+		A0B0C0D0E0F0000000000205 /* NativeAdFullLayouts.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B0C0D0E0F0000000000105 /* NativeAdFullLayouts.swift */; };
 		78A318202AECB46A00862997 /* FlutterGeneratedPluginSwiftPackage in Frameworks */ = {isa = PBXBuildFile; productRef = 78A3181F2AECB46A00862997 /* FlutterGeneratedPluginSwiftPackage */; };
 		97C146FC1CF9000F007C117D /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FA1CF9000F007C117D /* Main.storyboard */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
@@ -56,6 +59,9 @@
 		A0B0C0D0E0F0000000000100 /* NativeAdViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/NativeAdViews.swift; sourceTree = "<group>"; };
 		A0B0C0D0E0F0000000000101 /* NativeAdLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/NativeAdLayouts.swift; sourceTree = "<group>"; };
 		A0B0C0D0E0F0000000000102 /* AdmobNativeAdFactory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/AdmobNativeAdFactory.swift; sourceTree = "<group>"; };
+		A0B0C0D0E0F0000000000103 /* NativeAdSmallLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/NativeAdSmallLayouts.swift; sourceTree = "<group>"; };
+		A0B0C0D0E0F0000000000104 /* NativeAdMediumLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/NativeAdMediumLayouts.swift; sourceTree = "<group>"; };
+		A0B0C0D0E0F0000000000105 /* NativeAdFullLayouts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NativeAd/NativeAdFullLayouts.swift; sourceTree = "<group>"; };
 		78E0A7A72DC9AD7400C4905E /* FlutterGeneratedPluginSwiftPackage */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = FlutterGeneratedPluginSwiftPackage; path = Flutter/ephemeral/Packages/FlutterGeneratedPluginSwiftPackage; sourceTree = "<group>"; };
 		7AFA3C8E1D35360C0083082E /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Release.xcconfig; path = Flutter/Release.xcconfig; sourceTree = "<group>"; };
 		9740EEB21CF90195004384FC /* Debug.xcconfig */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xcconfig; name = Debug.xcconfig; path = Flutter/Debug.xcconfig; sourceTree = "<group>"; };
@@ -131,6 +137,9 @@
 				7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */,
 				A0B0C0D0E0F0000000000100 /* NativeAdViews.swift */,
 				A0B0C0D0E0F0000000000101 /* NativeAdLayouts.swift */,
+				A0B0C0D0E0F0000000000103 /* NativeAdSmallLayouts.swift */,
+				A0B0C0D0E0F0000000000104 /* NativeAdMediumLayouts.swift */,
+				A0B0C0D0E0F0000000000105 /* NativeAdFullLayouts.swift */,
 				A0B0C0D0E0F0000000000102 /* AdmobNativeAdFactory.swift */,
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
 			);
@@ -311,6 +320,9 @@
 				7884E8682EC3CC0700C636F2 /* SceneDelegate.swift in Sources */,
 				A0B0C0D0E0F0000000000200 /* NativeAdViews.swift in Sources */,
 				A0B0C0D0E0F0000000000201 /* NativeAdLayouts.swift in Sources */,
+				A0B0C0D0E0F0000000000203 /* NativeAdSmallLayouts.swift in Sources */,
+				A0B0C0D0E0F0000000000204 /* NativeAdMediumLayouts.swift in Sources */,
+				A0B0C0D0E0F0000000000205 /* NativeAdFullLayouts.swift in Sources */,
 				A0B0C0D0E0F0000000000202 /* AdmobNativeAdFactory.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

@@ -38,15 +38,14 @@
             app:layout_constraintVertical_chainStyle="spread_inside">
 
             <TextView
+                style="@style/Widget.AdmobBase.NativeAd.Headline"
                 android:id="@+id/ad_headline"
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
-                android:ellipsize="end"
                 android:includeFontPadding="false"
                 android:singleLine="true"
                 android:textColor="@color/ad_medium_meta_high_left_cta_right_title_text_color"
                 android:textSize="@dimen/ad_medium_meta_high_left_cta_right_title_text_size"
-                android:textStyle="bold"
                 app:layout_constraintEnd_toEndOf="parent"
                 app:layout_constraintStart_toStartOf="parent"
                 app:layout_constraintTop_toTopOf="parent"
@@ -82,15 +81,13 @@
             tools:text="@tools:sample/lorem/random" />
 
         <Button
-            android:stateListAnimator="@null"
+            style="@style/Widget.AdmobBase.NativeAd.CtaButton"
             android:id="@+id/ad_call_to_action"
             android:layout_width="0dp"
             android:layout_height="@dimen/ad_medium_meta_high_left_cta_right_cta_height"
             android:layout_marginBottom="@dimen/ad_medium_meta_high_left_cta_right_cta_margin_bottom"
-            android:textAllCaps="false"
             android:textColor="@color/ad_medium_meta_high_left_cta_right_cta_text_color"
             android:textSize="@dimen/ad_medium_meta_high_left_cta_right_cta_text_size"
-            android:textStyle="bold"
             app:layout_constraintBottom_toBottomOf="@id/ad_media"
             app:layout_constraintEnd_toEndOf="@id/ctlContent"
             app:layout_constraintStart_toStartOf="@id/ctlContent"

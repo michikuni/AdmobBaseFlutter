@@ -1,3 +1,5 @@
+import java.util.Base64
+
 plugins {
     id("com.android.application")
     // The Flutter Gradle Plugin must be applied after the Android and Kotlin Gradle plugins.
@@ -13,6 +15,21 @@ if (hasGoogleServices) {
 } else {
     logger.lifecycle("AdmobBase: android/app/google-services.json không tồn tại -> Firebase no-op.")
 }
+
+// Đọc --dart-define=APP_ENV=dev|prod từ Flutter CLI để chọn AdMob App ID tương ứng khi build release.
+// Build release với APP_ENV=dev (QA) dùng testAdmobAppId; prod (mặc định của release) dùng releaseAdmobAppId.
+val dartDefines: Map<String, String> = (project.findProperty("dart-defines") as? String)
+    ?.split(",")
+    ?.mapNotNull { encoded ->
+        runCatching { String(Base64.getDecoder().decode(encoded), Charsets.UTF_8) }
+            .getOrNull()
+            ?.takeIf { it.contains("=") }
+            ?.let { pair -> pair.substringBefore("=") to pair.substringAfter("=") }
+    }
+    ?.toMap()
+    ?: emptyMap()
+val appEnv = dartDefines["APP_ENV"]?.trim()?.lowercase().orEmpty()
+val isDevEnv = appEnv == "dev"
 
 // AdMob App ID (dạng ca-app-pub-xxx~yyy) - SDK đọc từ AndroidManifest lúc init, KHÔNG lấy từ Remote Config được.
 // iOS: ios/Flutter/Release.xcconfig (ADMOB_APP_ID).
@@ -46,7 +63,7 @@ android {
             manifestPlaceholders["admobAppId"] = testAdmobAppId
         }
         release {
-            manifestPlaceholders["admobAppId"] = releaseAdmobAppId
+            manifestPlaceholders["admobAppId"] = if (isDevEnv) testAdmobAppId else releaseAdmobAppId
             // TODO: thay bằng signing config thật trước khi release.
             signingConfig = signingConfigs.getByName("debug")
         }
@@ -70,13 +87,14 @@ dependencies {
     implementation("com.intuit.ssp:ssp-android:1.1.1")
 }
 
-// Chặn build release khi chưa điền AdMob App ID thật.
+// Chặn build release môi trường prod khi chưa điền AdMob App ID thật.
 tasks.matching { it.name == "preReleaseBuild" }.configureEach {
     doFirst {
-        if (releaseAdmobAppId.contains("REPLACE_ME")) {
+        if (!isDevEnv && releaseAdmobAppId.contains("REPLACE_ME")) {
             throw GradleException(
-                "Build RELEASE đang thiếu AdMob App ID thật (còn REPLACE_ME). " +
-                    "Điền releaseAdmobAppId trong android/app/build.gradle.kts."
+                "Build RELEASE (prod) đang thiếu AdMob App ID thật (còn REPLACE_ME). " +
+                    "Điền releaseAdmobAppId trong android/app/build.gradle.kts, " +
+                    "hoặc truyền --dart-define=APP_ENV=dev để build bản QA dùng ID test."
             )
         }
     }

@@ -5,4 +5,44 @@
         (Theme.Material.Light) để Button/TextView mặc định render giống hệt bản Kotlin.
     -->
     <style name="Theme.AdmobBase.NativeAd" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Palette màu gốc dùng chung cho các layout native (từng layout vẫn có thể override trong values/ad_*.xml) -->
+    <color name="ad_native_card_bg">#FFFFFF</color>
+    <color name="ad_native_card_stroke">#E5E6EB</color>
+    <color name="ad_native_title_text">#1D2129</color>
+    <color name="ad_native_desc_text">#86909C</color>
+    <color name="ad_native_badge_bg">#A9AEB8</color>
+    <color name="ad_native_badge_text">#FFFFFF</color>
+    <color name="ad_native_cta_text">#FFFFFF</color>
+    <color name="ad_native_cta_gradient_start">#1D39C4</color>
+    <color name="ad_native_cta_gradient_center">#2F54EB</color>
+    <color name="ad_native_cta_gradient_end">#597EF7</color>
+    <color name="ad_native_cta_outline">#165DFF</color>
+    <color name="ad_native_cta_transparent">#00000000</color>
+
+    <!-- Palette riêng cho bộ template (layout_native_ad_*) -->
+    <color name="ad_native_template_card_stroke">#E5E7EB</color>
+    <color name="ad_native_template_title_text">#1F2937</color>
+    <color name="ad_native_template_desc_text">#6B7280</color>
+    <color name="ad_native_template_badge_bg">#F4B400</color>
+    <color name="ad_native_template_cta_bg">#4F46E5</color>
+
+    <!-- Shared widget styles dùng chung trong layout_native_*.xml -->
+    <style name="Widget.AdmobBase.NativeAd.CtaButton.Base" parent="android:Widget.Material.Light.Button">
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.AdmobBase.NativeAd.CtaButton" parent="Widget.AdmobBase.NativeAd.CtaButton.Base">
+        <item name="android:textAllCaps">false</item>
+    </style>
+
+    <style name="Widget.AdmobBase.NativeAd.AdBadge" parent="android:Widget.Material.Light.TextView">
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="Widget.AdmobBase.NativeAd.Headline" parent="android:Widget.Material.Light.TextView">
+        <item name="android:ellipsize">end</item>
+        <item name="android:textStyle">bold</item>
+    </style>
 </resources>

@@ -47,6 +47,7 @@
                     android:orientation="horizontal">
 
                     <TextView
+                        style="@style/Widget.AdmobBase.NativeAd.AdBadge"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:paddingStart="@dimen/ad_template_full_label_padding_start"
@@ -55,8 +56,7 @@
                         android:paddingBottom="@dimen/ad_template_full_label_padding_bottom"
                         android:text="@string/ad_attribution"
                         android:textColor="@color/ad_template_full_label_text_color"
-                        android:textSize="@dimen/ad_template_full_label_text_size"
-                        android:textStyle="bold">
+                        android:textSize="@dimen/ad_template_full_label_text_size">
                         <aapt:attr name="android:background">
                             <shape android:shape="rectangle">
                                 <solid android:color="@color/ad_template_full_label_bg_color" />
@@ -66,15 +66,14 @@
                     </TextView>
 
                     <TextView
+                        style="@style/Widget.AdmobBase.NativeAd.Headline"
                         android:id="@+id/ad_headline"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="@dimen/ad_template_full_title_margin_start"
-                        android:ellipsize="end"
                         android:maxLines="1"
                         android:textColor="@color/ad_template_full_title_text_color"
-                        android:textSize="@dimen/ad_template_full_title_text_size"
-                        android:textStyle="bold" />
+                        android:textSize="@dimen/ad_template_full_title_text_size" />
                 </LinearLayout>
 
                 <TextView
@@ -90,15 +89,13 @@
         </LinearLayout>
 
         <Button
+            style="@style/Widget.AdmobBase.NativeAd.CtaButton"
             android:id="@+id/ad_call_to_action"
             android:layout_width="match_parent"
             android:layout_height="@dimen/ad_template_full_cta_height"
             android:layout_marginTop="@dimen/ad_template_full_cta_margin_top"
-            android:stateListAnimator="@null"
-            android:textAllCaps="false"
             android:textColor="@color/ad_template_full_cta_text_color"
-            android:textSize="@dimen/ad_template_full_cta_text_size"
-            android:textStyle="bold">
+            android:textSize="@dimen/ad_template_full_cta_text_size">
             <aapt:attr name="android:background">
                 <shape android:shape="rectangle">
                     <solid android:color="@color/ad_template_full_cta_bg_color" />

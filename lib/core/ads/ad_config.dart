@@ -2,6 +2,7 @@ import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
 
+import '../config/app_env.dart';
 import '../firebase/remote_config_service.dart';
 import 'ad_placement.dart';
 import 'ad_test_ids.dart';
@@ -55,8 +56,11 @@ class AdConfig {
   /// Đổi thành `false` ở đây là tắt ads ngay cả khi không có Firebase.
   static const defaultAdsEnabled = true;
 
-  /// Build debug/profile khóa cứng ID test - không bao giờ load ad thật khi dev.
-  static bool get useTestIds => !kReleaseMode;
+  @visibleForTesting
+  static bool? debugUseTestIdsOverride;
+
+  /// Môi trường `dev` hoặc build debug/profile khóa cứng ID test - không bao giờ load ad thật khi dev/QA.
+  static bool get useTestIds => debugUseTestIdsOverride ?? AppEnvConfig.useTestAdIds;
 
   /// Gọi 1 lần trong main(), TRƯỚC [RemoteConfigService.init].
   static void init() => RemoteConfigService.addOnActivatedListener(_applyToAdManagers);

@@ -1,3 +1,5 @@
+import 'package:flutter/foundation.dart';
+
 /// Điều phối chung giữa các fullscreen ad (interstitial / app open / rewarded...).
 ///
 /// - [isShowing]: đang có fullscreen ad -> ad khác KHÔNG được show đè.
@@ -10,10 +12,16 @@ class FullScreenAdGate {
   static bool _isShowing = false;
   static final Stopwatch _sinceDismiss = Stopwatch();
 
+  @visibleForTesting
+  static Duration? debugElapsedOverride;
+
   static bool get isShowing => _isShowing;
 
-  static bool hasElapsedSinceLastDismiss(Duration interval) =>
-      !_sinceDismiss.isRunning || _sinceDismiss.elapsed >= interval;
+  static bool hasElapsedSinceLastDismiss(Duration interval) {
+    if (!_sinceDismiss.isRunning) return true;
+    final elapsed = debugElapsedOverride ?? _sinceDismiss.elapsed;
+    return elapsed >= interval;
+  }
 
   static void onShown() => _isShowing = true;
 
@@ -22,5 +30,14 @@ class FullScreenAdGate {
     _sinceDismiss
       ..reset()
       ..start();
+  }
+
+  @visibleForTesting
+  static void resetForTesting() {
+    _isShowing = false;
+    _sinceDismiss
+      ..stop()
+      ..reset();
+    debugElapsedOverride = null;
   }
 }

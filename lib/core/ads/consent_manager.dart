@@ -30,6 +30,9 @@ class ConsentManager {
   /// Đã đủ điều kiện request ad chưa (cache đồng bộ, cập nhật sau mỗi lần consent đổi).
   static bool get canRequestAds => _canRequestAds;
 
+  @visibleForTesting
+  static void setCanRequestAdsForTesting(bool canRequestAds) => _canRequestAds = canRequestAds;
+
   /// Đọc trạng thái consent đã lưu - gọi trong main() trước runApp.
   static Future<void> loadCachedState() async {
     _canRequestAds = await ConsentInformation.instance.canRequestAds();

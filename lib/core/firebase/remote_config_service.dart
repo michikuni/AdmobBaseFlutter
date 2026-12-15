@@ -20,7 +20,7 @@ class RemoteConfigService {
 
   static FirebaseRemoteConfig? _config;
   static final _listeners = <VoidCallback>[];
-  static final _firstFetch = Completer<void>();
+  static Completer<void> _firstFetch = Completer<void>();
 
   /// Đăng ký callback chạy mỗi khi có bộ giá trị mới: lúc [init] (giá trị đã activate từ phiên
   /// trước) và sau mỗi lần fetch thành công. Đăng ký TRƯỚC [init] để không lỡ đợt đầu.
@@ -89,4 +89,22 @@ class RemoteConfigService {
   static bool getBool(String key, bool defaultValue) => _value(key)?.asBool() ?? defaultValue;
 
   static int getInt(String key, int defaultValue) => _value(key)?.asInt() ?? defaultValue;
+
+  @visibleForTesting
+  static void setConfigForTesting(
+    FirebaseRemoteConfig? config, {
+    bool notify = true,
+    bool completeFirstFetch = true,
+  }) {
+    _config = config;
+    if (notify) _notify();
+    if (completeFirstFetch) _completeFirstFetch();
+  }
+
+  @visibleForTesting
+  static void resetForTesting() {
+    _config = null;
+    _listeners.clear();
+    _firstFetch = Completer<void>();
+  }
 }
